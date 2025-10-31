@@ -1,0 +1,7 @@
+2025-08-16 05:08:05,064 - INFO - ====== WebDriver manager ======
+2025-08-16 05:08:06,195 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-16 05:08:06,418 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-16 05:08:06,601 - INFO - Driver [C:\Users\AJEEB SAGAR\.wdm\drivers\chromedriver\win64\139.0.7258.68\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-16 05:08:19,187 - ERROR - Failed to login to LinkedIn
+2025-08-16 05:08:19,187 - ERROR - Failed to login to LinkedIn
+2025-08-16 05:08:19,187 - ERROR - No profiles scraped. Cannot continue with analysis.

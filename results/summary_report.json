@@ -1,0 +1,184 @@
+{
+  "summary": {
+    "total_profiles_analyzed": 20,
+    "profiles_with_ml_dl_certifications": 7,
+    "profiles_with_ml_dl_courses": 8,
+    "profiles_with_ml_dl_skills": 13,
+    "average_confidence_score": 0.435,
+    "percentage_with_ml_dl_expertise": 65.0
+  },
+  "top_profiles": [
+    {
+      "name": "Ajeeb Sagar",
+      "headline": "CSE (AI & ML) Student at Dayananda Sagar University | AI/ML Researcher",
+      "confidence_score": 0.9999999999999999,
+      "ml_dl_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "NLP"
+      ],
+      "certifications": [
+        {
+          "name": "Introduction to Machine Learning",
+          "issuer": "Coursera",
+          "date": "2023"
+        }
+      ]
+    },
+    {
+      "name": "Hena Basheer",
+      "headline": "Aspiring AI Engineer | B.Tech Student at Dayananda Sagar University",
+      "confidence_score": 0.9999999999999999,
+      "ml_dl_skills": [
+        "Machine Learning"
+      ],
+      "certifications": [
+        {
+          "name": "Introduction to Machine Learning",
+          "issuer": "Coursera",
+          "date": "2023"
+        }
+      ]
+    },
+    {
+      "name": "Sophia Martinez",
+      "headline": "NLP Engineer at OpenAI",
+      "confidence_score": 0.9999999999999999,
+      "ml_dl_skills": [
+        "Natural Language Processing",
+        "Transformers",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch"
+      ],
+      "certifications": [
+        {
+          "name": "Natural Language Processing Specialization",
+          "issuer": "Coursera",
+          "date": "2019"
+        }
+      ]
+    },
+    {
+      "name": "Sarah Johnson",
+      "headline": "Senior Machine Learning Engineer at TechCorp",
+      "confidence_score": 0.9999999999999999,
+      "ml_dl_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "NLP"
+      ],
+      "certifications": [
+        {
+          "name": "Deep Learning Specialization",
+          "issuer": "Coursera",
+          "date": "2020"
+        },
+        {
+          "name": "AWS Machine Learning Specialty",
+          "issuer": "Amazon Web Services",
+          "date": "2021"
+        }
+      ]
+    },
+    {
+      "name": "Amay Anand",
+      "headline": "CSE Undergraduate | AI & ML Enthusiast | 2026 Graduate",
+      "confidence_score": 0.7999999999999999,
+      "ml_dl_skills": [],
+      "certifications": [
+        {
+          "name": "Machine Learning Specialization",
+          "issuer": "Coursera (Stanford/DeepLearning.AI)",
+          "date": "2024"
+        }
+      ]
+    },
+    {
+      "name": "Pushkar Pallav",
+      "headline": "Pre-final Year CSE (AI & ML) Student at Dayananda Sagar University",
+      "confidence_score": 0.7000000000000001,
+      "ml_dl_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Data Science"
+      ],
+      "certifications": [
+        {
+          "name": "Machine Learning Specialization",
+          "issuer": "Coursera",
+          "date": "2023"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Emily Rodriguez",
+      "headline": "AI Research Scientist | Deep Learning | Computer Vision",
+      "confidence_score": 0.6,
+      "ml_dl_skills": [
+        "Deep Learning",
+        "Computer Vision",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "certifications": []
+    },
+    {
+      "name": "David Kim",
+      "headline": "AI Research Scientist at Meta AI",
+      "confidence_score": 0.6,
+      "ml_dl_skills": [
+        "Reinforcement Learning",
+        "Computer Vision",
+        "PyTorch",
+        "Deep Learning",
+        "TensorFlow"
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Priya Sharma",
+      "headline": "Machine Learning Engineer at Microsoft",
+      "confidence_score": 0.6,
+      "ml_dl_skills": [
+        "Deep Learning",
+        "NLP",
+        "PyTorch",
+        "Azure ML",
+        "Transformers"
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Abhay Prakash Choubey",
+      "headline": "CSE Undergraduate | AI & ML Enthusiast",
+      "confidence_score": 0.4,
+      "ml_dl_skills": [],
+      "certifications": [
+        {
+          "name": "Machine Learning Specialization",
+          "issuer": "Coursera",
+          "date": "2024"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    "Most common ML/DL skills: Deep Learning, PyTorch, Machine Learning, TensorFlow, Computer Vision",
+    "Top certification issuers: Coursera, Amazon Web Services, Coursera (Stanford/DeepLearning.AI)",
+    "High confidence ML/DL expertise found in 4 profiles"
+  ],
+  "recommendations": [
+    "Consider further investigation of 10 profiles with low confidence scores",
+    "Focus on 7 profiles that may have hidden ML/DL skills",
+    "Consider expanding the dataset for more comprehensive analysis"
+  ]
+}

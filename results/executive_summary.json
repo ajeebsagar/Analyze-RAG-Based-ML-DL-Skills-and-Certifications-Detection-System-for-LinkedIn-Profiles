@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "total_profiles_analyzed": 5,
+    "profiles_with_ml_dl_certifications": 0,
+    "profiles_with_ml_dl_courses": 0,
+    "profiles_with_ml_dl_skills": 5,
+    "average_confidence_score": 0.3,
+    "percentage_with_ml_dl_expertise": 100.0
+  },
+  "top_profiles": [
+    {
+      "name": "Name not found",
+      "headline": "Headline not found",
+      "confidence_score": 0.30000000000000004,
+      "ml_dl_skills": [
+        "Based on the provided profile",
+        "I can infer the following ML/DL skills:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills are inferred from:\n\n1. Work experience descriptions: The profile mentions a Machine Learning Intern role",
+        "which likely involved working with ML/DL technologies.\n2. Project descriptions: Although no specific project descriptions are provided",
+        "the profile mentions interests in deep learning",
+        "computer vision",
+        "and NLP applications",
+        "which suggests that the individual may have worked on projects involving these areas.\n3. Education background: The profile mentions a Bachelor of Technology in Computer Science and Engineering (AI & ML) from Dayananda Sagar University",
+        "which suggests a strong foundation in AI and ML.\n4. Tools and technologies mentioned: The profile mentions Python",
+        "TensorFlow",
+        "and PyTorch",
+        "which are popular tools and technologies used in ML/DL.\n5. Industry context: The profile is from a similar profile",
+        "which suggests that the individual is likely working in the AI/ML industry or has experience in this field.\n\nNote that some skills may be implied but not explicitly stated",
+        "and this list is based on the provided information."
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Name not found",
+      "headline": "Headline not found",
+      "confidence_score": 0.30000000000000004,
+      "ml_dl_skills": [
+        "Based on the profile content",
+        "the inferred ML/DL skills are:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills can be inferred from:\n\n1. Work experience descriptions: The profile mentions a Machine Learning Intern role",
+        "which likely involved working with ML/DL technologies.\n2. Project descriptions: Although there are no specific project descriptions",
+        "the profile mentions interests in deep learning",
+        "computer vision",
+        "and NLP applications",
+        "which suggests that the individual has worked on or is familiar with these areas.\n3. Education background: The profile mentions a Bachelor of Technology in Computer Science and Engineering (AI & ML) from Dayananda Sagar University",
+        "which suggests a strong foundation in AI and ML.\n4. Tools and technologies mentioned: The profile mentions Python",
+        "TensorFlow",
+        "and PyTorch",
+        "which are popular ML/DL tools and technologies.\n5. Industry context: The profile is from a similar profile",
+        "which suggests that the individual is likely working in the AI/ML industry or has experience in this field.\n\nNote that some skills may not be explicitly stated",
+        "but can be inferred based on the context and information provided."
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Name not found",
+      "headline": "Headline not found",
+      "confidence_score": 0.30000000000000004,
+      "ml_dl_skills": [
+        "Based on the provided profile",
+        "I can infer the following ML/DL skills:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills are inferred from the following:\n\n1. Work experience descriptions: The profile mentions a Machine Learning Intern position",
+        "which likely involved working with ML/DL technologies.\n2. Project descriptions: Although no specific project descriptions are provided",
+        "the profile mentions interests in deep learning",
+        "computer vision",
+        "and NLP applications",
+        "which suggests that the individual has worked on projects involving these areas.\n3. Education background: The profile mentions a Bachelor of Technology in Computer Science and Engineering (AI & ML) from Dayananda Sagar University",
+        "which suggests that the individual has received formal education in AI and ML.\n4. Tools and technologies mentioned: The profile mentions Python",
+        "TensorFlow",
+        "and PyTorch",
+        "which are popular tools and technologies used in ML/DL.\n5. Industry context: The profile is from a similar profile",
+        "which suggests that the individual is likely working in the AI/ML industry or has experience working with AI/ML technologies.\n\nNote that some skills may be implied but not explicitly stated",
+        "such as knowledge of neural networks",
+        "convolutional neural networks",
+        "or recurrent neural networks",
+        "which are common in deep learning."
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Name not found",
+      "headline": "Headline not found",
+      "confidence_score": 0.30000000000000004,
+      "ml_dl_skills": [
+        "Based on the profile content",
+        "the inferred ML/DL skills are:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills can be inferred from:\n\n1. Work experience descriptions: The profile mentions a Machine Learning Intern role",
+        "which likely involved working with ML/DL technologies.\n2. Project descriptions: Although no specific project descriptions are provided",
+        "the profile mentions interests in deep learning",
+        "computer vision",
+        "and NLP applications",
+        "which suggests that the individual may have worked on projects involving these areas.\n3. Education background: The profile mentions a Bachelor of Technology in Computer Science and Engineering (AI & ML) from Dayananda Sagar University",
+        "which suggests a strong foundation in AI and ML.\n4. Tools and technologies mentioned: The profile mentions Python",
+        "TensorFlow",
+        "and PyTorch",
+        "which are popular tools and technologies used in ML/DL.\n5. Industry context: The profile is from a similar profile in the same industry",
+        "which suggests that the individual is likely familiar with ML/DL concepts and technologies."
+      ],
+      "certifications": []
+    },
+    {
+      "name": "Name not found",
+      "headline": "Headline not found",
+      "confidence_score": 0.30000000000000004,
+      "ml_dl_skills": [
+        "Based on the profile content",
+        "I infer the following ML/DL skills:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills are inferred from:\n\n1. Work experience descriptions: The profile mentions a Machine Learning Intern role",
+        "which likely involved working with ML/DL technologies.\n2. Project descriptions: Although no specific project descriptions are provided",
+        "the profile mentions interests in deep learning",
+        "computer vision",
+        "and NLP applications",
+        "which suggests that the individual has worked on projects involving these areas.\n3. Education background: The profile mentions a Bachelor of Technology in Computer Science and Engineering (AI & ML) from Dayananda Sagar University",
+        "which suggests that the individual has received formal education in AI and ML.\n4. Tools and technologies mentioned: The profile mentions Python",
+        "TensorFlow",
+        "and PyTorch",
+        "which are popular ML/DL tools and technologies.\n5. Industry context: The profile is from a similar profile",
+        "which suggests that the individual is likely working in the AI/ML industry or has experience in this field.\n\nNote that some skills may be implied but not explicitly stated",
+        "such as knowledge of neural networks",
+        "convolutional neural networks",
+        "or recurrent neural networks",
+        "which are common in deep learning."
+      ],
+      "certifications": []
+    }
+  ],
+  "insights": [
+    "Most common ML/DL skills: TensorFlow, Machine Learning, PyTorch, Natural Language Processing, Deep Learning",
+    "High confidence ML/DL expertise found in 0 profiles"
+  ],
+  "recommendations": [
+    "Consider further investigation of 5 profiles with low confidence scores",
+    "Consider expanding the dataset for more comprehensive analysis"
+  ]
+}

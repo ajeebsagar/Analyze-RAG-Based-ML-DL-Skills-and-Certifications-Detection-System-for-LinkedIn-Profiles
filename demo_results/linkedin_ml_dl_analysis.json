@@ -1,0 +1,570 @@
+[
+  {
+    "url": "https://www.linkedin.com/in/sample-ml-engineer",
+    "name": "Sarah Johnson",
+    "headline": "Senior Machine Learning Engineer at TechCorp",
+    "location": "San Francisco, CA",
+    "about": "Experienced ML engineer with expertise in deep learning, computer vision, and NLP. Passionate about building scalable AI solutions.",
+    "experience": [
+      {
+        "title": "Senior Machine Learning Engineer",
+        "company": "TechCorp",
+        "duration": "2021 - Present"
+      },
+      {
+        "title": "Data Scientist",
+        "company": "AI Startup",
+        "duration": "2019 - 2021"
+      }
+    ],
+    "education": [
+      {
+        "school": "Stanford University",
+        "degree": "Master of Science",
+        "field": "Computer Science",
+        "years": "2017 - 2019"
+      }
+    ],
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Computer Vision",
+      "NLP"
+    ],
+    "certifications": [
+      {
+        "name": "Deep Learning Specialization",
+        "issuer": "Coursera",
+        "date": "2020"
+      },
+      {
+        "name": "AWS Machine Learning Specialty",
+        "issuer": "Amazon Web Services",
+        "date": "2021"
+      }
+    ],
+    "courses": [
+      {
+        "name": "CS229: Machine Learning",
+        "number": "CS229"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Image Classification System",
+        "description": "Built a CNN-based image classification system using TensorFlow and achieved 95% accuracy on ImageNet dataset."
+      }
+    ],
+    "scraped_at": "2024-01-01T00:00:00",
+    "ml_dl_analysis": {
+      "has_ml_dl_certification": true,
+      "has_ml_dl_course": true,
+      "has_ml_dl_skill": true,
+      "ml_dl_certifications": [
+        {
+          "name": "Deep Learning Specialization",
+          "issuer": "Coursera",
+          "date": "2020"
+        },
+        {
+          "name": "AWS Machine Learning Specialty",
+          "issuer": "Amazon Web Services",
+          "date": "2021"
+        }
+      ],
+      "ml_dl_courses": [
+        {
+          "name": "CS229: Machine Learning",
+          "number": "CS229"
+        }
+      ],
+      "ml_dl_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "NLP",
+        "Based on the provided LinkedIn profiles",
+        "I infer the following ML/DL skills:\n\nDeep Learning",
+        "Computer Vision",
+        "NLP",
+        "TensorFlow",
+        "PyTorch",
+        "Python",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization",
+        "Image Classification",
+        "Natural Language Processing",
+        "Solar Forecasting",
+        "Antimicrobial Resistance",
+        "Machine Learning",
+        "Scalable AI Solutions\n\nNote that some of these skills may be explicitly mentioned in the profiles",
+        "while others can be inferred based on the context and tools/technologies mentioned."
+      ],
+      "inferred_skills": [
+        "Based on the provided LinkedIn profiles",
+        "I infer the following ML/DL skills:\n\nDeep Learning",
+        "Computer Vision",
+        "NLP",
+        "TensorFlow",
+        "PyTorch",
+        "Python",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization",
+        "Image Classification",
+        "Natural Language Processing",
+        "Solar Forecasting",
+        "Antimicrobial Resistance",
+        "Machine Learning",
+        "Scalable AI Solutions\n\nNote that some of these skills may be explicitly mentioned in the profiles",
+        "while others can be inferred based on the context and tools/technologies mentioned."
+      ],
+      "confidence_score": 1.0,
+      "analysis_reasoning": [
+        "Found 2 ML/DL certification(s)",
+        "Found 1 ML/DL course(s)",
+        "Found 22 explicit ML/DL skill(s)",
+        "Inferred 16 additional ML/DL skill(s) through analysis",
+        "High confidence in ML/DL expertise"
+      ]
+    }
+  },
+  {
+    "url": "https://www.linkedin.com/in/sample-data-scientist",
+    "name": "Michael Chen",
+    "headline": "Data Scientist | Machine Learning | Python",
+    "location": "New York, NY",
+    "about": "Data scientist with strong background in statistics and machine learning. Experienced in building predictive models and data pipelines.",
+    "experience": [
+      {
+        "title": "Data Scientist",
+        "company": "DataCorp",
+        "duration": "2020 - Present"
+      }
+    ],
+    "education": [
+      {
+        "school": "MIT",
+        "degree": "Bachelor of Science",
+        "field": "Mathematics",
+        "years": "2016 - 2020"
+      }
+    ],
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "Machine Learning",
+      "Statistics",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "certifications": [
+      {
+        "name": "Google Data Analytics Professional Certificate",
+        "issuer": "Google",
+        "date": "2022"
+      }
+    ],
+    "courses": [],
+    "projects": [
+      {
+        "name": "Customer Churn Prediction",
+        "description": "Developed a machine learning model to predict customer churn with 88% accuracy using logistic regression and random forests."
+      }
+    ],
+    "scraped_at": "2024-01-01T00:00:00",
+    "ml_dl_analysis": {
+      "has_ml_dl_certification": false,
+      "has_ml_dl_course": false,
+      "has_ml_dl_skill": true,
+      "ml_dl_certifications": [],
+      "ml_dl_courses": [],
+      "ml_dl_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Pandas",
+        "Scikit-learn",
+        "Based on the provided profiles",
+        "I infer the following ML/DL skills:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Logistic Regression",
+        "Random Forests",
+        "Scikit-learn",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: Michael Chen's experience as a Data Scientist at DataCorp and Hemashree's experience as a Machine Learning Intern at Bharat Intern.\n* Project descriptions: Michael Chen's project on customer churn prediction using logistic regression and random forests",
+        "and Hemashree's research experience in machine learning applications for solar forecasting and antimicrobial resistance.\n* Education background: Hemashree's Bachelor of Technology in Computer Science and Engineering (AI & ML) and Master of Science in Computer Science from Dayananda Sagar University.\n* Tools and technologies mentioned: Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "AWS Machine Learning Specialty",
+        "and Deep Learning Specialization.\n* Industry context: The profiles are from the data science and machine learning industry",
+        "which suggests a focus on ML/DL skills."
+      ],
+      "inferred_skills": [
+        "Based on the provided profiles",
+        "I infer the following ML/DL skills:\n\nPython",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Logistic Regression",
+        "Random Forests",
+        "Scikit-learn",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: Michael Chen's experience as a Data Scientist at DataCorp and Hemashree's experience as a Machine Learning Intern at Bharat Intern.\n* Project descriptions: Michael Chen's project on customer churn prediction using logistic regression and random forests",
+        "and Hemashree's research experience in machine learning applications for solar forecasting and antimicrobial resistance.\n* Education background: Hemashree's Bachelor of Technology in Computer Science and Engineering (AI & ML) and Master of Science in Computer Science from Dayananda Sagar University.\n* Tools and technologies mentioned: Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "AWS Machine Learning Specialty",
+        "and Deep Learning Specialization.\n* Industry context: The profiles are from the data science and machine learning industry",
+        "which suggests a focus on ML/DL skills."
+      ],
+      "confidence_score": 0.30000000000000004,
+      "analysis_reasoning": [
+        "Found 24 explicit ML/DL skill(s)",
+        "Inferred 20 additional ML/DL skill(s) through analysis",
+        "No clear evidence of ML/DL expertise"
+      ]
+    }
+  },
+  {
+    "url": "https://www.linkedin.com/in/sample-software-engineer",
+    "name": "David Wilson",
+    "headline": "Software Engineer | Full Stack Developer",
+    "location": "Seattle, WA",
+    "about": "Full-stack software engineer with expertise in web development and cloud technologies. Passionate about clean code and user experience.",
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "WebCorp",
+        "duration": "2019 - Present"
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Washington",
+        "degree": "Bachelor of Science",
+        "field": "Computer Science",
+        "years": "2015 - 2019"
+      }
+    ],
+    "skills": [
+      "JavaScript",
+      "Python",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker",
+      "Git"
+    ],
+    "certifications": [],
+    "courses": [],
+    "projects": [
+      {
+        "name": "E-commerce Platform",
+        "description": "Built a full-stack e-commerce platform using React, Node.js, and MongoDB with payment integration."
+      }
+    ],
+    "scraped_at": "2024-01-01T00:00:00",
+    "ml_dl_analysis": {
+      "has_ml_dl_certification": false,
+      "has_ml_dl_course": false,
+      "has_ml_dl_skill": true,
+      "ml_dl_certifications": [],
+      "ml_dl_courses": [],
+      "ml_dl_skills": [
+        "Based on the profile content",
+        "I infer the following ML/DL skills:\n\nMachine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "NLP\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: David Wilson's work experience at WebCorp is not explicitly mentioned as ML/DL related",
+        "but his project description mentions building a full-stack e-commerce platform",
+        "which could involve some ML/DL techniques.\n* Project descriptions: David Wilson's project description mentions building a full-stack e-commerce platform",
+        "which could involve some ML/DL techniques.\n* Education background: David Wilson has a Bachelor of Science in Computer Science from the University of Washington",
+        "which could provide a foundation for learning ML/DL.\n* Tools and technologies mentioned: David Wilson's skills include JavaScript",
+        "Python",
+        "React",
+        "Node.js",
+        "AWS",
+        "Docker",
+        "and Git",
+        "which are not typically used in ML/DL",
+        "but could be used in conjunction with ML/DL tools.\n* Industry context: The industry context is not explicitly mentioned",
+        "but the presence of ML/DL skills in similar profiles suggests that David Wilson may have some exposure to ML/DL.\n\nNote that these skills are inferred and not explicitly stated in David Wilson's profile."
+      ],
+      "inferred_skills": [
+        "Based on the profile content",
+        "I infer the following ML/DL skills:\n\nMachine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "NLP\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: David Wilson's work experience at WebCorp is not explicitly mentioned as ML/DL related",
+        "but his project description mentions building a full-stack e-commerce platform",
+        "which could involve some ML/DL techniques.\n* Project descriptions: David Wilson's project description mentions building a full-stack e-commerce platform",
+        "which could involve some ML/DL techniques.\n* Education background: David Wilson has a Bachelor of Science in Computer Science from the University of Washington",
+        "which could provide a foundation for learning ML/DL.\n* Tools and technologies mentioned: David Wilson's skills include JavaScript",
+        "Python",
+        "React",
+        "Node.js",
+        "AWS",
+        "Docker",
+        "and Git",
+        "which are not typically used in ML/DL",
+        "but could be used in conjunction with ML/DL tools.\n* Industry context: The industry context is not explicitly mentioned",
+        "but the presence of ML/DL skills in similar profiles suggests that David Wilson may have some exposure to ML/DL.\n\nNote that these skills are inferred and not explicitly stated in David Wilson's profile."
+      ],
+      "confidence_score": 0.30000000000000004,
+      "analysis_reasoning": [
+        "Found 20 explicit ML/DL skill(s)",
+        "Inferred 20 additional ML/DL skill(s) through analysis",
+        "No clear evidence of ML/DL expertise"
+      ]
+    }
+  },
+  {
+    "url": "https://www.linkedin.com/in/sample-ai-researcher",
+    "name": "Dr. Emily Rodriguez",
+    "headline": "AI Research Scientist | Deep Learning | Computer Vision",
+    "location": "Boston, MA",
+    "about": "Research scientist specializing in deep learning and computer vision. Published multiple papers in top-tier conferences and journals.",
+    "experience": [
+      {
+        "title": "AI Research Scientist",
+        "company": "ResearchLab",
+        "duration": "2022 - Present"
+      },
+      {
+        "title": "PhD Student",
+        "company": "MIT",
+        "duration": "2018 - 2022"
+      }
+    ],
+    "education": [
+      {
+        "school": "MIT",
+        "degree": "PhD",
+        "field": "Computer Science",
+        "years": "2018 - 2022"
+      },
+      {
+        "school": "Stanford University",
+        "degree": "Master of Science",
+        "field": "Computer Science",
+        "years": "2016 - 2018"
+      }
+    ],
+    "skills": [
+      "Deep Learning",
+      "Computer Vision",
+      "PyTorch",
+      "TensorFlow",
+      "Python",
+      "C++",
+      "Research"
+    ],
+    "certifications": [],
+    "courses": [
+      {
+        "name": "6.869: Computer Vision",
+        "number": "6.869"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Object Detection in Medical Images",
+        "description": "Developed a novel deep learning architecture for medical image analysis, achieving state-of-the-art results on multiple datasets."
+      }
+    ],
+    "publications": [
+      {
+        "title": "Advanced Deep Learning for Medical Image Analysis",
+        "publisher": "CVPR",
+        "date": "2023"
+      }
+    ],
+    "scraped_at": "2024-01-01T00:00:00",
+    "ml_dl_analysis": {
+      "has_ml_dl_certification": false,
+      "has_ml_dl_course": true,
+      "has_ml_dl_skill": true,
+      "ml_dl_certifications": [],
+      "ml_dl_courses": [
+        {
+          "name": "6.869: Computer Vision",
+          "number": "6.869"
+        }
+      ],
+      "ml_dl_skills": [
+        "Deep Learning",
+        "Computer Vision",
+        "PyTorch",
+        "TensorFlow",
+        "Based on the profile content",
+        "the inferred ML/DL skills are:\n\nDeep Learning",
+        "Computer Vision",
+        "Object Detection",
+        "PyTorch",
+        "TensorFlow",
+        "Python",
+        "C++",
+        "Research",
+        "Natural Language Processing",
+        "Machine Learning",
+        "Solar Forecasting",
+        "Antimicrobial Resistance",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization\n\nNote that these skills are inferred based on the provided context",
+        "including work experience descriptions",
+        "project descriptions",
+        "education background",
+        "tools and technologies mentioned",
+        "and industry context."
+      ],
+      "inferred_skills": [
+        "Based on the profile content",
+        "the inferred ML/DL skills are:\n\nDeep Learning",
+        "Computer Vision",
+        "Object Detection",
+        "PyTorch",
+        "TensorFlow",
+        "Python",
+        "C++",
+        "Research",
+        "Natural Language Processing",
+        "Machine Learning",
+        "Solar Forecasting",
+        "Antimicrobial Resistance",
+        "AWS Machine Learning Specialty",
+        "Deep Learning Specialization\n\nNote that these skills are inferred based on the provided context",
+        "including work experience descriptions",
+        "project descriptions",
+        "education background",
+        "tools and technologies mentioned",
+        "and industry context."
+      ],
+      "confidence_score": 0.7,
+      "analysis_reasoning": [
+        "Found 1 ML/DL course(s)",
+        "Found 24 explicit ML/DL skill(s)",
+        "Inferred 20 additional ML/DL skill(s) through analysis",
+        "Moderate confidence in ML/DL expertise"
+      ]
+    }
+  },
+  {
+    "url": "https://www.linkedin.com/in/sample-business-analyst",
+    "name": "Lisa Thompson",
+    "headline": "Business Analyst | Data Analysis | Excel",
+    "location": "Chicago, IL",
+    "about": "Business analyst with strong analytical skills and experience in data visualization and business intelligence tools.",
+    "experience": [
+      {
+        "title": "Business Analyst",
+        "company": "BusinessCorp",
+        "duration": "2021 - Present"
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Chicago",
+        "degree": "Bachelor of Science",
+        "field": "Business Administration",
+        "years": "2017 - 2021"
+      }
+    ],
+    "skills": [
+      "Excel",
+      "SQL",
+      "Tableau",
+      "Power BI",
+      "Data Analysis",
+      "Business Intelligence"
+    ],
+    "certifications": [
+      {
+        "name": "Tableau Desktop Specialist",
+        "issuer": "Tableau",
+        "date": "2022"
+      }
+    ],
+    "courses": [],
+    "projects": [
+      {
+        "name": "Sales Performance Dashboard",
+        "description": "Created comprehensive sales performance dashboards using Tableau to track KPIs and identify trends."
+      }
+    ],
+    "scraped_at": "2024-01-01T00:00:00",
+    "ml_dl_analysis": {
+      "has_ml_dl_certification": false,
+      "has_ml_dl_course": false,
+      "has_ml_dl_skill": true,
+      "ml_dl_certifications": [],
+      "ml_dl_courses": [],
+      "ml_dl_skills": [
+        "Based on the profile content",
+        "I infer the following ML/DL skills:\n\nData Analysis",
+        "Data Visualization",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: Lisa Thompson's work experience as a Business Analyst and her project on creating sales performance dashboards using Tableau suggest familiarity with data analysis and visualization tools.\n* Project descriptions: The project on creating sales performance dashboards using Tableau implies knowledge of data visualization and business intelligence tools.\n* Education background: Lisa Thompson's Bachelor of Science in Business Administration from the University of Chicago does not explicitly mention ML/DL",
+        "but her skills in Excel",
+        "SQL",
+        "and Tableau suggest a background in data analysis and visualization.\n* Tools and technologies mentioned: The presence of Tableau",
+        "Power BI",
+        "and SQL in Lisa Thompson's skills list suggests familiarity with data analysis and visualization tools.\n* Industry context: The industry context of business analysis and data visualization suggests that Lisa Thompson may have exposure to ML/DL concepts",
+        "even if not explicitly stated.\n\nNote that these inferences are based on the provided information and may not be exhaustive or definitive."
+      ],
+      "inferred_skills": [
+        "Based on the profile content",
+        "I infer the following ML/DL skills:\n\nData Analysis",
+        "Data Visualization",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision\n\nThese skills are inferred from the following:\n\n* Work experience descriptions: Lisa Thompson's work experience as a Business Analyst and her project on creating sales performance dashboards using Tableau suggest familiarity with data analysis and visualization tools.\n* Project descriptions: The project on creating sales performance dashboards using Tableau implies knowledge of data visualization and business intelligence tools.\n* Education background: Lisa Thompson's Bachelor of Science in Business Administration from the University of Chicago does not explicitly mention ML/DL",
+        "but her skills in Excel",
+        "SQL",
+        "and Tableau suggest a background in data analysis and visualization.\n* Tools and technologies mentioned: The presence of Tableau",
+        "Power BI",
+        "and SQL in Lisa Thompson's skills list suggests familiarity with data analysis and visualization tools.\n* Industry context: The industry context of business analysis and data visualization suggests that Lisa Thompson may have exposure to ML/DL concepts",
+        "even if not explicitly stated.\n\nNote that these inferences are based on the provided information and may not be exhaustive or definitive."
+      ],
+      "confidence_score": 0.30000000000000004,
+      "analysis_reasoning": [
+        "Found 19 explicit ML/DL skill(s)",
+        "Inferred 19 additional ML/DL skill(s) through analysis",
+        "No clear evidence of ML/DL expertise"
+      ]
+    }
+  }
+]
